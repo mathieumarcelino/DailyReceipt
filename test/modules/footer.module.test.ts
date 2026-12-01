@@ -46,7 +46,7 @@ describe("footerModule.renderReceipt", () => {
     footerModule.renderReceipt({ quote: null, printedAt: new Date(2026, 0, 1, 7, 30) }, ctx, { showQuote: true });
 
     const last = ctx.getLines().at(-1)!;
-    assert.equal(last.text, "Généré par DailyReceipt le 07:30");
+    assert.equal(last.text, "Généré par DailyReceipt à 07:30");
     assert.equal(last.align, "center");
   });
 });

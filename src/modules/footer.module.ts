@@ -27,7 +27,7 @@ const footerModule: ReceiptModule<FooterConfig, FooterData> = {
       ctx.text(`« ${data.quote} »`, { align: "center" });
     }
     ctx.spacer(1);
-    ctx.text(`Généré par DailyReceipt le ${formatFrenchTime(data.printedAt)}`, { align: "center" });
+    ctx.text(`Généré par DailyReceipt à ${formatFrenchTime(data.printedAt)}`, { align: "center" });
   },
 };
 
